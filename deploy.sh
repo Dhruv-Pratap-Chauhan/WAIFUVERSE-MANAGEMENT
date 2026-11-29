@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Configuration
-VPS_IP="15.235.193.186"
+VPS_IP="${VPS_IP:?Set VPS_IP environment variable}"
 VPS_USER="ubuntu"
 VPS_PATH="/home/$VPS_USER/waifu_mgmt"
 SERVICE_NAME="waifu-mgmt"
