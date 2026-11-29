@@ -11,3 +11,17 @@ Automated **Telegram group management & moderation bot** built with **Python**, 
 - **Language:** Python 3
 - **Databases:** MongoDB, SQL (PostgreSQL / SQLite)
 - **Libraries:** `python-telegram-bot`, `Telethon`, `Pyrogram`, `PyMongo`, `SQLAlchemy`
+
+## Setup & Environment Variables
+1. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+2. Configure required environment variables (`API_ID`, `API_HASH`, `TOKEN`, `OWNER_ID`, `DATABASE_URL`, `MONGO_DB_URI`).
+3. Start the bot:
+   ```bash
+   bash start.sh
+   ```
+
+## License
+Licensed under the [MIT License](LICENSE).
